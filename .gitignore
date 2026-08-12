@@ -1,0 +1,22 @@
+# Entorno virtual
+venv/
+
+# Archivos sensibles
+.env
+
+# Caché de Python
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Archivos temporales
+resultados_temp.xlsx
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+#Archivos de datos
+*.xlsx
